@@ -1,34 +1,16 @@
 {
-  "name": "hermes-agent",
+  "name": "owl-alpha-gateway",
   "version": "1.0.0",
-  "description": "An AI agent with advanced tool-calling capabilities, featuring a flexible toolsets system for organizing and managing tools.",
-  "private": true,
-  "workspaces": [
-    "apps/*",
-    "ui-tui",
-    "ui-tui/packages/*",
-    "web"
-  ],
+  "description": "OWL-ALPHA backend gateway for OpenRouter",
+  "main": "server.js",
   "scripts": {
-    "postinstall": "echo '✅ Browser tools ready. Run: python run_agent.py --help'"
+    "start": "node server.js"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/NousResearch/Hermes-Agent.git"
-  },
-  "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/NousResearch/Hermes-Agent/issues"
-  },
-  "homepage": "https://github.com/NousResearch/Hermes-Agent#readme",
   "dependencies": {
-    "@streamdown/math": "^1.0.2",
-    "agent-browser": "^0.26.0"
-  },
-  "overrides": {
-    "lodash": "4.18.1"
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
   },
   "engines": {
-    "node": ">=20.0.0"
+    "node": ">=18"
   }
 }
